@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: 2025 - 2026 University of Manchester
+#
+# SPDX-License-Identifier: apache-2.0
+
+name: Check Repository Ruleset
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  check:
+    if: ${{ !startsWith(github.head_ref, 'dependabot/') }}
+    name: Check Ruleset
+    uses: UoMResearchIT/actions/.github/workflows/check-ruleset.yaml@main
+    permissions:
+      contents: read
+    # Ruleset parameters to skip when comparing, e.g. if this repository
+    # needs code owner review. Use the parameter's own name, not the rule's.
+    # with:
+    #   ignore: '["require_code_owner_review"]'
