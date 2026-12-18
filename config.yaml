@@ -1,0 +1,95 @@
+#------------------------------------------------------------
+# Values for this lesson.
+#------------------------------------------------------------
+
+# Which carpentry is this (swc, dc, lc, or cp)?
+# swc: Software Carpentry
+# dc: Data Carpentry
+# lc: Library Carpentry
+# cp: Carpentries (to use for instructor training for instance)
+# incubator: The Carpentries Incubator
+carpentry: 'incubator'
+
+# Overall title for pages.
+title: 'Agile Project Management for dRTPs'
+
+# Date the lesson was created (YYYY-MM-DD, this is empty by default)
+created: '2026-12-18'
+
+designed and developed by: Adina Rahim, Andrew Gait, Monika Byrne Svata
+
+# Comma-separated list of keywords for the lesson
+keywords: 'agile, scrum, kanban, dRTPs, software, lesson, lego, minecraft'
+
+# Life cycle stage of the lesson
+# possible values: pre-alpha, alpha, beta, stable
+life_cycle: 'stable'
+
+# License of the lesson
+license: 'CC BY-NC-SA 4.0'
+
+# Link to the source repository for this lesson
+source: 'https://github.com/UoMResearchIT/Agile-Project-Management-for-dRTPs'
+
+# Default branch of your lesson
+branch: 'development'
+
+# Who to contact if there are any issues
+contact: 'adina.rahim@manchester.ac.uk'
+
+# Navigation ------------------------------------------------
+#
+# Use the following menu items to specify the order of
+# individual pages in each dropdown section. Leave blank to
+# include all pages in the folder.
+#
+# Example -------------
+#
+#
+# episodes:
+# - introduction.md
+# - first-steps.md
+#
+# learners:
+# - setup.md
+#
+# instructors:
+# - instructor-notes.md
+#
+# profiles:
+# - one-learner.md
+# - another-learner.md
+
+# Order of episodes in your lesson
+episodes:
+- learning_objectives.md
+- introduction.md
+- kanban.md
+- scrum.md
+- scrum_or_kanban.md
+- kanban_practical.md
+- scrum_practical.md
+- requirements_tooling.md
+- kanban_tooling.md
+- scrum_tooling.md
+- references_external.md
+
+# Information for Learners
+learners:
+- setup.md
+- organiser_guide.md
+- reference.md
+
+
+# Information for Instructors
+instructors:
+
+# Learner Profiles
+profiles:
+
+# Customisation ---------------------------------------------
+#
+# This space below is where custom yaml items (e.g. pinning
+# sandpaper and varnish versions) should live
+
+
