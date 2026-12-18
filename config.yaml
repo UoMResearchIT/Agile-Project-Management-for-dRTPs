@@ -11,12 +11,12 @@
 carpentry: 'incubator'
 
 # Overall title for pages.
-title: 'Agile Fundamentals'
+title: 'Agile Project Management for dRTPs'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
-created: '2025-11-27'
+created: '2026-12-18'
 
-designed and developed by: Adina Rahim
+designed and developed by: Adina Rahim, Andrew Gait, Monika Byrne Svata
 
 # Comma-separated list of keywords for the lesson
 keywords: 'agile, scrum, kanban, dRTPs, software, lesson, lego, minecraft'
@@ -29,10 +29,10 @@ life_cycle: 'stable'
 license: 'CC BY-NC-SA 4.0'
 
 # Link to the source repository for this lesson
-source: 'https://github.com/UoMResearchIT/Agile-Fundamentals-Training'
+source: 'https://github.com/UoMResearchIT/Agile-Project-Management-for-dRTPs'
 
 # Default branch of your lesson
-branch: 'main'
+branch: 'development'
 
 # Who to contact if there are any issues
 contact: 'adina.rahim@manchester.ac.uk'
@@ -79,7 +79,6 @@ learners:
 - setup.md
 - organiser_guide.md
 - reference.md
-- po_guide.md
 
 
 # Information for Instructors
